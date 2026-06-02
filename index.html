@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>MedQueue - Smart Hospital Appointment & Queue Management System</title>
+  <meta name="description" content="Streamline patient appointments, reduce waiting times by 70%, and enhance healthcare efficiency through MedQueue's intelligent digital queue tracking and reservation dashboard.">
+  <meta name="keywords" content="hospital queue management, medical appointment system, doctor availability, token generation, patient tracking, smart healthcare system">
+  
+  <!-- Favicon Mock -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏥</text></svg>">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header id="main-header">
+    <div class="container">
+      <a href="#" class="logo" id="header-logo">
+        <i data-lucide="activity"></i> Med<span>Queue</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="active" id="nav-home">Home</a>
+        <a href="#about" id="nav-about">About</a>
+        <a href="#features" id="nav-features">Features</a>
+        <a href="#how-it-works" id="nav-workflow">How It Works</a>
+        <a href="#sandbox" id="nav-sandbox">Live Demo</a>
+        <a href="#departments" id="nav-depts">Departments</a>
+        <a href="#contact" id="nav-contact">Contact</a>
+        <a href="#sandbox" class="btn btn-primary" id="nav-cta-btn">Launch Simulator</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge badge-primary">Next-Gen Patient Flow</span>
+        <h1>Smart Hospital <span>Appointment & Queue</span> Management System</h1>
+        <p>Streamline patient appointments, reduce waiting times, and enhance healthcare efficiency through intelligent queue management and real-time token tracking.</p>
+        <div class="hero-actions">
+          <a href="#sandbox" class="btn btn-success" id="hero-btn-book"><i data-lucide="calendar-plus"></i> Book Appointment</a>
+          <a href="#sandbox" class="btn btn-secondary" id="hero-btn-status"><i data-lucide="monitor"></i> View Queue Status</a>
+        </div>
+      </div>
+      <div class="hero-image reveal">
+        <img src="assets/hero_illustration.png" alt="Smart Hospital Queue Management Illustration with Doctors and Patients" id="hero-illus-img">
+        <div class="shape-1"></div>
+        <div class="shape-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT THE SYSTEM & BENEFITS
+       ========================================================================== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <!-- Nested glassmorphism cards showcasing dashboard indicators -->
+          <div class="glass-panel" style="padding: 2.5rem; position: relative;">
+            <div class="badge badge-success" style="margin-bottom: 1.5rem;">Hospital Efficiency Overview</div>
+            <h3 style="margin-bottom: 1rem; font-size: 1.5rem;"><i data-lucide="bar-chart-3" style="vertical-align: middle; color: var(--primary); margin-right: 0.5rem;"></i> Smart Diagnostics</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem;">Our platform acts as a digital traffic controller for modern medical facilities, automatically balancing walk-ins, online reservations, and doctor schedules.</p>
+            
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+              <div style="background: #fff; padding: 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(226, 232, 240, 0.8); display: flex; align-items: center; justify-content: space-between;">
+                <span style="font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="clock" style="color: var(--primary);"></i> Queue Waiting Time</span>
+                <span style="color: var(--success); font-weight: 700;">-70% Average</span>
+              </div>
+              <div style="background: #fff; padding: 1rem; border-radius: var(--radius-sm); border: 1px solid rgba(226, 232, 240, 0.8); display: flex; align-items: center; justify-content: space-between;">
+                <span style="font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check-square" style="color: var(--primary);"></i> Patient Retention Rate</span>
+                <span style="color: var(--primary); font-weight: 700;">98.4% Checked</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <span class="badge badge-primary">How We Assist</span>
+          <h3>Optimizing Healthcare Flows through Smart Queue Intelligence</h3>
+          <p>MedQueue revolutionizes the way hospitals handle patient visits. By bridging the gap between digital scheduling and physical wait queues, we eliminate crowded waiting areas, reduce receptionist workloads, and keep patients informed at every step of their journey.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i data-lucide="check"></i>
+              <div>
+                <h4>Reduced Waiting Time</h4>
+                <p>Ensures patients arrive just in time for their consultation.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="check"></i>
+              <div>
+                <h4>Better Patient Experience</h4>
+                <p>Live SMS updates and online monitoring dashboards.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="check"></i>
+              <div>
+                <h4>Automated Scheduling</h4>
+                <p>Intelligent algorithm arranges doctor-patient schedules.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i data-lucide="check"></i>
+              <div>
+                <h4>Real-Time Updates</h4>
+                <p>Dashboard reflects instant queue shifts and updates.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Benefits & Statistics Section -->
+      <div class="benefits-stats reveal" id="stats-section">
+        <div class="glass-panel stat-card">
+          <span class="stat-num" id="stat-wait-time">70%</span>
+          <h4>Reduced Wait Time</h4>
+          <p>Decrease in average waiting lobby congestion.</p>
+        </div>
+        <div class="glass-panel stat-card">
+          <span class="stat-num" id="stat-satisfaction">95%</span>
+          <h4>Patient Satisfaction</h4>
+          <p>Higher positive feedback from digital queue users.</p>
+        </div>
+        <div class="glass-panel stat-card">
+          <span class="stat-num" id="stat-efficiency">45%</span>
+          <h4>Operational Boost</h4>
+          <p>Increase in daily consultation completions.</p>
+        </div>
+        <div class="glass-panel stat-card">
+          <span class="stat-num" id="stat-allocation">100%</span>
+          <h4>Resource Allocation</h4>
+          <p>Automatic staff shift adjustments and tracking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       KEY FEATURES
+       ========================================================================== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-primary">Comprehensive Features</span>
+        <h2>Advanced Modules for Complete Control</h2>
+        <p>Built with enterprise scalability in mind, MedQueue addresses every point of pain in patient flow management.</p>
+      </div>
+      <div class="features-grid">
+        <!-- 1 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="globe"></i></div>
+          <h3>Online Booking</h3>
+          <p>Patients schedule consultations at home. Seamless timeslot selections reduce walk-in friction.</p>
+        </div>
+        <!-- 2 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="eye"></i></div>
+          <h3>Real-Time Tracking</h3>
+          <p>Live digital queue display allows patients to track their position via smartphone browsers.</p>
+        </div>
+        <!-- 3 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="user-check"></i></div>
+          <h3>Doctor Availability</h3>
+          <p>Real-time updates showing which doctors are available, in consultation, or on short break.</p>
+        </div>
+        <!-- 4 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="ticket"></i></div>
+          <h3>Automated Tokens</h3>
+          <p>Instant ticket printouts and SMS codes containing category, number, and estimated call time.</p>
+        </div>
+        <!-- 5 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="mail"></i></div>
+          <h3>SMS & Email Alerts</h3>
+          <p>Automatic reminders sent when a patient is next in line to prevent missed appointments.</p>
+        </div>
+        <!-- 6 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="folder-heart"></i></div>
+          <h3>Patient History</h3>
+          <p>Quick access to previous consultation logs and prescription logs for medical staff.</p>
+        </div>
+        <!-- 7 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="shield-alert"></i></div>
+          <h3>Emergency Priority</h3>
+          <p>Allows admins to override the standard queue sequence to immediately slot emergency cases.</p>
+        </div>
+        <!-- 8 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="network"></i></div>
+          <h3>Multi-Department</h3>
+          <p>Coordinates separate waiting lists across Orthopedics, Cardiology, Pediatrics, and more.</p>
+        </div>
+        <!-- 9 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="layout-dashboard"></i></div>
+          <h3>Admin Dashboard</h3>
+          <p>Comprehensive controls for receptionists to manage patient flow, check-ins, and doctor shifts.</p>
+        </div>
+        <!-- 10 -->
+        <div class="glass-panel feature-card reveal">
+          <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+          <h3>Secure EHR Records</h3>
+          <p>Encrypted records adhere to safety guidelines, safeguarding sensitive patient data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       HOW IT WORKS
+       ========================================================================== -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-primary">Step-by-Step Workflow</span>
+        <h2>How The Queue Flow Works</h2>
+        <p>A simple, step-by-step automation that connects online patient check-in with doctor consultations.</p>
+      </div>
+      <div class="timeline reveal">
+        <!-- 1 -->
+        <div class="timeline-step">
+          <div class="step-num">01</div>
+          <h3>Registration</h3>
+          <p>Patient checks in online or at the reception kiosk.</p>
+        </div>
+        <!-- 2 -->
+        <div class="timeline-step">
+          <div class="step-num">02</div>
+          <h3>Booking</h3>
+          <p>Selects a preferred doctor, time slot, and reason.</p>
+        </div>
+        <!-- 3 -->
+        <div class="timeline-step">
+          <div class="step-num">03</div>
+          <h3>Token Generated</h3>
+          <p>Instant unique queue ticket code issued dynamically.</p>
+        </div>
+        <!-- 4 -->
+        <div class="timeline-step">
+          <div class="step-num">04</div>
+          <h3>Queue Assignment</h3>
+          <p>System prioritizes and maps patient to their slot.</p>
+        </div>
+        <!-- 5 -->
+        <div class="timeline-step">
+          <div class="step-num">05</div>
+          <h3>Consultation</h3>
+          <p>Patient visits doctor when token status updates to Active.</p>
+        </div>
+        <!-- 6 -->
+        <div class="timeline-step">
+          <div class="step-num">06</div>
+          <h3>Feedback & Follow</h3>
+          <p>Receipt, prescription digital dispatch, and follow-up.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SANDBOX LIVE DASHBOARD (INTERACTIVE SIMULATOR)
+       ========================================================================== -->
+  <section class="section sandbox" id="sandbox">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-success">Interactive Sandbox Demo</span>
+        <h2>Live System Simulator</h2>
+        <p>Book a test appointment below and watch the queue update in real-time. Toggle doctor availability to test flow changes.</p>
+      </div>
+
+      <!-- Main Interactive Dashboard Container -->
+      <div class="dashboard-layout reveal">
+        
+        <!-- Sidebar: Simulation Control / Booking Form -->
+        <div class="glass-panel dashboard-sidebar" id="sandbox-controls">
+          <h3 class="sidebar-title"><i data-lucide="plus-circle" style="color: var(--primary);"></i> Book Simulator</h3>
+          
+          <form class="booking-form" id="sim-booking-form">
+            <div class="form-group">
+              <label for="patient-name">Patient Name</label>
+              <input type="text" id="patient-name" placeholder="Enter patient name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="dept-select">Select Department</label>
+              <select id="dept-select" required>
+                <option value="GEN">General Medicine</option>
+                <option value="CAR">Cardiology</option>
+                <option value="ORT">Orthopedics</option>
+                <option value="PED">Pediatrics</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="priority-select">Priority Level</label>
+              <select id="priority-select">
+                <option value="Normal">Normal Route</option>
+                <option value="Emergency">Emergency Case</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="btn btn-success" style="margin-top: 1rem;" id="submit-booking">
+              <i data-lucide="ticket"></i> Book & Tokenize
+            </button>
+          </form>
+
+          <hr style="margin: 2rem 0; border: none; border-top: 1px solid #cbd5e1;">
+
+          <h3 class="sidebar-title"><i data-lucide="sliders" style="color: var(--primary);"></i> Simulator Settings</h3>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <button class="btn btn-secondary" id="btn-next-patient" style="font-size: 0.85rem; width: 100%;">
+              <i data-lucide="skip-forward"></i> Call Next Patient
+            </button>
+            <button class="btn btn-secondary" id="btn-auto-simulate" style="font-size: 0.85rem; width: 100%; border-color: var(--success); color: var(--success);">
+              <i data-lucide="play"></i> Toggle Auto-Flow
+            </button>
+          </div>
+        </div>
+
+        <!-- Main Dashboard View -->
+        <div class="dashboard-main">
+          
+          <!-- Top Row: Real-time Statistics Indicators -->
+          <div class="dashboard-stats">
+            <div class="glass-panel dash-stat-card">
+              <div class="dash-stat-icon blue"><i data-lucide="users"></i></div>
+              <div class="dash-stat-info">
+                <span>Waiting Patients</span>
+                <h3 id="dash-wait-count">6</h3>
+              </div>
+            </div>
+            <div class="glass-panel dash-stat-card">
+              <div class="dash-stat-icon green"><i data-lucide="clock"></i></div>
+              <div class="dash-stat-info">
+                <span>Est. Wait Time</span>
+                <h3 id="dash-wait-time">24 Mins</h3>
+              </div>
+            </div>
+            <div class="glass-panel dash-stat-card">
+              <div class="dash-stat-icon amber"><i data-lucide="check-circle-2"></i></div>
+              <div class="dash-stat-info">
+                <span>Consulted Today</span>
+                <h3 id="dash-served-count">18</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Queue Lists and Availability -->
+          <div class="dashboard-grid">
+            
+            <!-- Active Queue Listing -->
+            <div class="glass-panel" style="padding: 1.5rem;" id="queue-list-panel">
+              <div class="panel-header">
+                <h3><i data-lucide="list-ordered" style="color: var(--primary);"></i> Active Patient Queue</h3>
+                <span class="badge badge-primary" id="live-indicator"><i data-lucide="radio" style="vertical-align: middle; width: 14px; height: 14px; display: inline-block; animation: pulseBg 2s infinite; margin-right: 0.25rem;"></i> LIVE Queue</span>
+              </div>
+              <div class="active-queue-list" id="queue-list-container">
+                <!-- Javascript will inject queue rows dynamically -->
+              </div>
+            </div>
+
+            <!-- Doctor availability and charts -->
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+              
+              <!-- Doctor Availability Grid -->
+              <div class="glass-panel" style="padding: 1.5rem;" id="doc-availability-panel">
+                <div class="panel-header">
+                  <h3><i data-lucide="user-cog" style="color: var(--primary);"></i> Doctor Status</h3>
+                </div>
+                <div class="doctors-grid" id="doctors-list-container">
+                  <!-- Javascript will inject doctors status dynamically -->
+                </div>
+              </div>
+
+              <!-- Real-time Chart Sandbox Mockup -->
+              <div class="glass-panel" style="padding: 1.5rem;" id="charts-panel">
+                <div class="panel-header">
+                  <h3><i data-lucide="trending-up" style="color: var(--primary);"></i> Queue Load Chart</h3>
+                  <span style="font-size: 0.75rem; color: var(--text-light); font-weight: 600;">Hourly Token Load</span>
+                </div>
+                <!-- Dynamic SVG Area Chart -->
+                <div style="margin-top: 1rem;">
+                  <svg class="line-graph-svg" viewBox="0 0 400 180" id="svg-line-chart">
+                    <!-- Chart Gradients -->
+                    <defs>
+                      <linearGradient id="chart-gradient" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="var(--primary)" stop-opacity="0.3"/>
+                        <stop offset="100%" stop-color="var(--primary)" stop-opacity="0.0"/>
+                      </linearGradient>
+                    </defs>
+                    <!-- Grid Lines -->
+                    <line x1="0" y1="30" x2="400" y2="30" stroke="#f1f5f9" stroke-width="1" />
+                    <line x1="0" y1="80" x2="400" y2="80" stroke="#f1f5f9" stroke-width="1" />
+                    <line x1="0" y1="130" x2="400" y2="130" stroke="#f1f5f9" stroke-width="1" />
+                    <!-- Area & Line Paths (drawn dynamically by script) -->
+                    <path class="line-graph-area" d="M 0 180 L 0 180 Z" id="chart-area-path"></path>
+                    <path class="line-graph-path" d="" id="chart-line-path"></path>
+                    <!-- Pulse Nodes (drawn dynamically by script) -->
+                    <g id="chart-node-group"></g>
+                  </svg>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       DEPARTMENTS SECTION
+       ========================================================================== -->
+  <section class="section departments" id="departments">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-primary">Medical Specialties</span>
+        <h2>Supported Hospital Departments</h2>
+        <p>MedQueue segregates tokens and waiting rooms by specialization, ensuring faster routing to respective clinics.</p>
+      </div>
+      <div class="depts-grid">
+        <!-- 1 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="stethoscope"></i></div>
+          <h3>General Medicine</h3>
+          <p>Routine health diagnostics, physical checks, and initial assessments.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong id="dept-GEN-wait">2</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>3</strong> Doctors</span>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="heart-pulse"></i></div>
+          <h3>Cardiology</h3>
+          <p>Heart monitoring, electrocardiograms, and cardiovascular treatments.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong id="dept-CAR-wait">1</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>2</strong> Doctors</span>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="bone"></i></div>
+          <h3>Orthopedics</h3>
+          <p>Joint, bone treatments, fracture repairs, and physiotherapy guidance.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong id="dept-ORT-wait">2</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>2</strong> Doctors</span>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="baby"></i></div>
+          <h3>Pediatrics</h3>
+          <p>Specialized childcare, child vaccinations, and adolescent medicine.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong id="dept-PED-wait">1</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>2</strong> Doctors</span>
+          </div>
+        </div>
+        <!-- 5 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="brain"></i></div>
+          <h3>Neurology</h3>
+          <p>Brain functions, spinal cord health, and neural nervous disorders.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong>0</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>1</strong> Doctor</span>
+          </div>
+        </div>
+        <!-- 6 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="sparkles"></i></div>
+          <h3>Dermatology</h3>
+          <p>Skin disease treatments, allergy checks, and aesthetic skincare.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong>0</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>1</strong> Doctor</span>
+          </div>
+        </div>
+        <!-- 7 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="smile"></i></div>
+          <h3>ENT Care</h3>
+          <p>Specialist diagnostics for Ear, Nose, and Throat complications.</p>
+          <div class="dept-status">
+            <span><i data-lucide="users"></i> <strong>0</strong> Waiting</span>
+            <span><i data-lucide="user-check"></i> <strong>1</strong> Doctor</span>
+          </div>
+        </div>
+        <!-- 8 -->
+        <div class="glass-panel dept-card reveal">
+          <div class="dept-icon"><i data-lucide="ambulance"></i></div>
+          <h3>Emergency</h3>
+          <p>Critical, round-the-clock emergency prioritization and trauma care.</p>
+          <div class="dept-status" style="color: var(--danger);">
+            <span><i data-lucide="alert-triangle"></i> Priority Call</span>
+            <span><i data-lucide="clock"></i> Instant</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TECHNOLOGY STACK
+       ========================================================================== -->
+  <section class="section" id="tech-stack">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-primary">Modern Architecture</span>
+        <h2>Our Technology Stack</h2>
+        <p>MedQueue is powered by enterprise-ready components ensuring sub-second sync and high security.</p>
+      </div>
+      <div class="tech-grid">
+        <!-- 1 -->
+        <div class="glass-panel tech-card reveal">
+          <i data-lucide="layout"></i>
+          <h3>Frontend Engine</h3>
+          <p>HTML5, CSS3, ES6 JavaScript, and React framework. Rendered responsively using CSS Grid layouts.</p>
+          <span class="tech-tag">UX Interface</span>
+        </div>
+        <!-- 2 -->
+        <div class="glass-panel tech-card reveal">
+          <i data-lucide="server"></i>
+          <h3>Backend Logic</h3>
+          <p>Constructed using Node.js / Django or Flask. Processes high token concurrency and queues securely.</p>
+          <span class="tech-tag">API Gateway</span>
+        </div>
+        <!-- 3 -->
+        <div class="glass-panel tech-card reveal">
+          <i data-lucide="database"></i>
+          <h3>Database Layer</h3>
+          <p>MySQL / MongoDB instances storing appointment logs, patient history records, and schemas.</p>
+          <span class="tech-tag">EHR Database</span>
+        </div>
+        <!-- 4 -->
+        <div class="glass-panel tech-card reveal">
+          <i data-lucide="key-round"></i>
+          <h3>Auth & Channels</h3>
+          <p>JWT tokens / OAuth security combined with SMS Twilio and SMTP Email Notification API grids.</p>
+          <span class="tech-tag">Notifications</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIALS SECTION
+       ========================================================================== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-primary">User Reviews</span>
+        <h2>What Our Users Say</h2>
+        <p>Loved by medical teams, administration staff, and patients alike.</p>
+      </div>
+      
+      <div class="testimonial-container reveal">
+        <div class="glass-panel testimonial-wrapper">
+          <div class="testimonial-slider" id="testimonial-slider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <p class="testimonial-quote">"Before MedQueue, our lobby was always congested. Now, patients check their queue status from their phone and only arrive when it's their turn. It has reduced our lobby congestion by 70%!"</p>
+              <div class="testimonial-author">
+                <div class="author-img">AS</div>
+                <span class="author-name">Dr. Anand Srinivasan</span>
+                <span class="author-role">Chief Medical Officer, Chennai General Hospital</span>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <p class="testimonial-quote">"As a patient, nothing is worse than sitting in a waiting room for hours while feeling sick. Being able to book, get a token, and watch the queue update in real-time has made clinical visits stress-free."</p>
+              <div class="testimonial-author">
+                <div class="author-img">MK</div>
+                <span class="author-name">Manoj Kumar</span>
+                <span class="author-role">Adyar Clinic Outpatient</span>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <p class="testimonial-quote">"The automated token scheduling and email reminders have significantly lowered our missed appointment rates. MedQueue integrated seamlessly with our existing records database."</p>
+              <div class="testimonial-author">
+                <div class="author-img">SL</div>
+                <span class="author-name">Sneha Lakshman</span>
+                <span class="author-role">Nungambakkam Health Centre Administrator</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="slider-controls">
+          <button class="slider-dot active" data-index="0" aria-label="Go to slide 1"></button>
+          <button class="slider-dot" data-index="1" aria-label="Go to slide 2"></button>
+          <button class="slider-dot" data-index="2" aria-label="Go to slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT & SUPPORT
+       ========================================================================== -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      
+      <div class="contact-info reveal">
+        <div>
+          <span class="badge badge-primary">Get In Touch</span>
+          <h2 style="font-size: 2.25rem; margin-top: 0.5rem; margin-bottom: 1rem;">Have Questions? Contact Us</h2>
+          <p style="color: var(--text-muted);">Reach out to our sales and technical support teams. We provide full deployment guidance for hospitals, clinics, and health networks.</p>
+        </div>
+        
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="map-pin"></i></div>
+          <div class="info-text">
+            <h4>Hospital Address</h4>
+            <p>100 Healthcare Parkway, Medical Plaza, Suite 400</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="phone"></i></div>
+          <div class="info-text">
+            <h4>Emergency Contact Number</h4>
+            <p><a href="tel:+18005550199">+1 (800) 555-0199 (Toll Free)</a></p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <div class="info-icon"><i data-lucide="mail"></i></div>
+          <div class="info-text">
+            <h4>Email Support</h4>
+            <p><a href="mailto:support@medqueue.com">support@medqueue.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-panel contact-form reveal">
+        <h3>Send a Message</h3>
+        <form id="landing-contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" placeholder="Hospital Demo Request" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" placeholder="Describe your hospital needs..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="btn-submit-contact"><i data-lucide="send"></i> Send Inquiry</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <i data-lucide="activity"></i> Med<span>Queue</span>
+          </a>
+          <p>Streamlining global clinic operations and outpatient queue flow. Enhancing patient care and digital transparency.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Follow us on Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="Follow us on LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="Follow us on Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="Watch our videos on YouTube"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About System</a>
+            <a href="#features">Key Features</a>
+            <a href="#sandbox">Demo Sandbox</a>
+            <a href="#departments">Departments</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Support Center</h3>
+          <div class="footer-links">
+            <a href="#contact">Contact Support</a>
+            <a href="#contact">Live Chat Support</a>
+            <a href="#">FAQ Guidebook</a>
+            <a href="#">Developer API Docs</a>
+            <a href="#">Security Audits</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Stay Updated</h3>
+          <p style="margin-bottom: 1rem; font-size: 0.85rem;">Subscribe to our healthcare technology newsletter for insights.</p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="Your work email..." aria-label="Work Email Address">
+            <button class="btn btn-success" style="padding: 0.5rem 1rem; font-size: 0.85rem;" id="btn-subscribe">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 MedQueue Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cookie settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       FLOATING LIVE CHAT WIDGET
+       ========================================================================== -->
+  <div class="chat-widget">
+    <!-- Chat Box Window -->
+    <div class="glass-panel chat-box" id="chat-window">
+      <div class="chat-header">
+        <h3><i data-lucide="message-square"></i> MedQueue Support</h3>
+        <button id="chat-close" aria-label="Close live chat"><i data-lucide="x"></i></button>
+      </div>
+      <div class="chat-messages" id="chat-messages-box">
+        <div class="chat-msg bot">
+          Hello! I am your virtual MedQueue assistant. Ask me anything about appointments, token queues, or departments.
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" placeholder="Type a message..." aria-label="Chat Message Input">
+        <button id="chat-send" aria-label="Send message"><i data-lucide="send" style="width: 16px; height: 16px;"></i></button>
+      </div>
+    </div>
+    <!-- Floating Circular Trigger Button -->
+    <button class="chat-trigger" id="chat-toggle" aria-label="Open support live chat">
+      <i data-lucide="message-circle"></i>
+    </button>
+  </div>
+
+  <!-- Dynamic Status Alerts Popup -->
+  <div class="alert-popup success" id="alert-popup">
+    <i data-lucide="check-circle"></i>
+    <div id="alert-message">Appointment Booked Successfully!</div>
+  </div>
+
+  <!-- Main JavaScript App -->
+  <script src="js/app.js"></script>
+</body>
+</html>
