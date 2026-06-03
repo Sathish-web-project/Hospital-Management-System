@@ -2,25 +2,24 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "chrome",
-            "request": "launch",
-            "name": "Launch Chrome (Local Server)",
-            "url": "http://localhost:8080",
-            "webRoot": "${workspaceFolder}",
-            "preLaunchTask": "Start HTTP Server"
-        },
-        {
-            "type": "chrome",
-            "request": "launch",
-            "name": "Launch index.html (Direct File)",
-            "file": "${workspaceFolder}/index.html"
-        },
-        {
-            "type": "chrome",
-            "request": "attach",
             "name": "Attach to Chrome",
             "port": 9222,
+            "request": "attach",
+            "type": "chrome",
             "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch index.html",
+            "file": "${workspaceFolder}/index.html"
         }
     ]
 }
